@@ -896,38 +896,6 @@
       }
     },
     {
-      "id": "theme-switch",
-      "title": "Light/Dark Theme Switch",
-      "category": "frontend",
-      "tech": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      "repo": "https://github.com/TranceMeli/ThemeSwitch",
-      "demo": null,
-      "screenshots": [
-        "https://github.com/user-attachments/assets/12b3c1d0-fa94-485a-93e2-3e8c489ca49f",
-        "https://github.com/user-attachments/assets/161e6bec-e046-4517-b6e5-c30900803bdb",
-        "https://github.com/user-attachments/assets/5049f179-8f04-4437-80a9-9a182e9f7e8c",
-        "https://github.com/user-attachments/assets/acdb2db4-ff44-4c11-92ab-154b1d0ab1c6"
-      ],
-      "de": {
-        "subtitle": "Umschalter zwischen hellem und dunklem Theme mit Toggle und Button",
-        "highlights": [
-          "Zwei Farbpaletten für den hellen und dunklen Modus",
-          "Umschalten per Toggle oder Button"
-        ]
-      },
-      "en": {
-        "subtitle": "Switch between a light and a dark theme with a toggle and a button",
-        "highlights": [
-          "Two color palettes for light and dark mode",
-          "Switching via toggle or button"
-        ]
-      }
-    },
-    {
       "id": "dice-roller",
       "title": "Dice Roller",
       "category": "frontend",
@@ -991,35 +959,6 @@
           "Live conversion while typing, in both directions",
           "Flexible input for feet and inches (e.g. 5'9\" or 5 9)",
           "Strict input validation with hints, accessible, fonts are self-hosted"
-        ]
-      }
-    },
-    {
-      "id": "pride-flag",
-      "title": "Rainbow Meaning Cards",
-      "category": "frontend",
-      "tech": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      "repo": "https://github.com/TranceMeli/PrideFlag",
-      "demo": null,
-      "screenshots": [
-        "https://raw.githubusercontent.com/TranceMeli/PrideFlag/HEAD/assets/flag_screen.png"
-      ],
-      "de": {
-        "subtitle": "Kleines Frontend-Projekt: Regenbogen mit erklärten Farbbedeutungen",
-        "highlights": [
-          "Vertikaler Regenbogen der Pride-Flagge mit sechs Farben",
-          "Klick auf eine Farbe öffnet ein Modal mit der Bedeutung"
-        ]
-      },
-      "en": {
-        "subtitle": "Small frontend project: a rainbow with explained color meanings",
-        "highlights": [
-          "Vertical rainbow based on the Pride flag with six colors",
-          "Clicking a color opens a modal explaining its meaning"
         ]
       }
     },
@@ -1093,29 +1032,6 @@
       }
     },
     {
-      "id": "holy-grail-design",
-      "title": "Holy Grail Layout",
-      "category": "frontend",
-      "tech": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      "repo": "https://github.com/TranceMeli/HolyGrailDesign",
-      "demo": null,
-      "screenshots": [
-        "https://github.com/user-attachments/assets/7bfcf4af-32ac-47e9-b2d8-ff19e359329c"
-      ],
-      "de": {
-        "subtitle": "Showcase des „Holy Grail“-Layouts mit HTML und CSS",
-        "highlights": []
-      },
-      "en": {
-        "subtitle": "Showcase of the “Holy Grail” layout in HTML and CSS",
-        "highlights": []
-      }
-    },
-    {
       "id": "songdatabase",
       "title": "Song Database",
       "category": "desktop",
@@ -1123,30 +1039,36 @@
         "Python",
         "PySide (Qt 6)",
         "SQLAlchemy",
-        "SQLite"
+        "SQLite",
+        "pytest"
       ],
       "repo": "https://github.com/TranceMeli/Songdatabase",
       "demo": null,
       "screenshots": [
         "https://raw.githubusercontent.com/TranceMeli/Songdatabase/HEAD/assets/preview_1.png",
+        "https://raw.githubusercontent.com/TranceMeli/Songdatabase/HEAD/assets/preview_3.png",
         "https://raw.githubusercontent.com/TranceMeli/Songdatabase/HEAD/assets/preview_2.png"
       ],
       "de": {
         "subtitle": "Lokale Desktop-App zum Katalogisieren eigener Songs",
         "highlights": [
-          "Titel, Artist, Genre, BPM, Tonart, Links, Cover und die Geschichte hinter jedem Song",
-          "Vollständiges CRUD mit Tabellenansicht, Live-Suche und sortierbaren Spalten",
-          "Cover als Thumbnail pro Song",
-          "Entstanden aus dem Bedarf, die eigenen Tracks zu ordnen"
+          "Titel, Artist, Genre, BPM, Tonleiter, Links, Cover und die Geschichte hinter jedem Song",
+          "Vollständiges CRUD mit Tabellenansicht, Live-Suche und sortierbaren Spalten, Suche und Sortierung bleiben nach dem Speichern erhalten",
+          "Dunkles und helles Theme mit geprüften Kontrasten, Tastaturkürzel, Leerzustände und Formularfehler direkt am Feld",
+          "Datenmodell mit SQLAlchemy, geprüfte Eingaben (BPM 1 bis 999), Links nur als http(s) und aufgeräumte Cover-Dateien",
+          "Datenbank- und Oberflächenschicht sauber getrennt, Beispieldaten per Seed-Skript",
+          "83 automatisierte Tests mit pytest, die ohne Display laufen und die echten Daten nicht anfassen"
         ]
       },
       "en": {
         "subtitle": "Local desktop app for cataloguing my own tracks",
         "highlights": [
           "Title, artist, genre, BPM, key, links, cover art and the story behind each song",
-          "Full CRUD with table view, live search and sortable columns",
-          "Cover art shown as a thumbnail per song",
-          "Born from the need to organize my own music"
+          "Full CRUD with table view, live search and sortable columns, search and sort stay active after saving",
+          "Dark and light theme with checked contrast ratios, keyboard shortcuts, empty states and inline form errors",
+          "Data model with SQLAlchemy, validated input (BPM 1 to 999), links opened as http(s) only and tidied-up cover files",
+          "Database and UI layers cleanly separated, example data via a seed script",
+          "83 automated tests with pytest that run without a display and never touch the real data"
         ]
       }
     },
@@ -1247,94 +1169,6 @@
           "Difficulty levels and a clean split into game logic, UI and word service",
           "Generic Host with dependency injection"
         ]
-      }
-    },
-    {
-      "id": "key-arrow-menu",
-      "title": "Arrow Key Menu",
-      "category": "desktop",
-      "tech": [
-        "C#",
-        "Console"
-      ],
-      "repo": "https://github.com/TranceMeli/KeyArrowMenu",
-      "demo": null,
-      "screenshots": [
-        "https://github.com/user-attachments/assets/b7dc8582-4083-43bb-bc1a-9e25ffce92bf"
-      ],
-      "de": {
-        "subtitle": "Wiederverwendbares Pfeiltasten-Menü für C#-Konsolenanwendungen",
-        "highlights": [
-          "Eine einzelne Datei, keine Abhängigkeiten",
-          "Einfache Fluent-Syntax: Optionen mit Aktionen hinzufügen"
-        ]
-      },
-      "en": {
-        "subtitle": "Reusable arrow-key menu for C# console applications",
-        "highlights": [
-          "Drop in one file, no dependencies",
-          "Simple fluent syntax: add options with actions"
-        ]
-      }
-    },
-    {
-      "id": "console-countdown",
-      "title": "ASCII Countdown",
-      "category": "desktop",
-      "tech": [
-        "C#",
-        "Console"
-      ],
-      "repo": "https://github.com/TranceMeli/ConsoleCountdown",
-      "demo": null,
-      "screenshots": [
-        "https://github.com/user-attachments/assets/de2e1099-8fee-45b4-b286-d785cc15e632"
-      ],
-      "de": {
-        "subtitle": "Wiederverwendbare ASCII-Countdown-Komponente für C#-Konsolenspiele",
-        "highlights": [
-          "ASCII-Fortschrittsbalken mit visuellem Feedback",
-          "Optionaler Abbruch mit Q, keine Abhängigkeiten"
-        ]
-      },
-      "en": {
-        "subtitle": "Reusable ASCII countdown component for C# console games",
-        "highlights": [
-          "ASCII progress bar with visual feedback",
-          "Optional cancel with Q, no dependencies"
-        ]
-      }
-    },
-    {
-      "id": "random-menu-generator",
-      "title": "Zufalls-Essens-Generator",
-      "category": "desktop",
-      "tech": [
-        "C#",
-        ".NET",
-        "Console"
-      ],
-      "repo": "https://github.com/TranceMeli/ZufallsEssensGenerator",
-      "demo": null,
-      "screenshots": [
-        "https://github.com/user-attachments/assets/4d20f252-99c2-4b6e-beb8-9801ddd914a0"
-      ],
-      "de": {
-        "subtitle": "Konsolen-App, die zufällig ein komplettes Menü zusammenstellt",
-        "highlights": [
-          "Völlig zufällig oder nach Länderküche (Italien, Japan, Mexiko, Griechenland)",
-          "Warenkorb mit Gesamtpreis und simuliertem Bestellvorgang",
-          "ASCII-Oberfläche mit Tastaturnavigation"
-        ]
-      },
-      "en": {
-        "subtitle": "Console app that puts together a random full menu",
-        "highlights": [
-          "Completely random or by cuisine (Italy, Japan, Mexico, Greece)",
-          "Shopping cart with total price and a simulated ordering process",
-          "ASCII UI with keyboard navigation"
-        ],
-        "title": "Random Menu Generator"
       }
     },
     {
