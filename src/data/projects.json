@@ -320,38 +320,37 @@
       "status": "wip",
       "screenshots": [
         "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-list.jpg",
+        "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-overview.jpg",
         "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-detail.jpg",
-        "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-files.jpg",
-        "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-viewer.jpg",
         "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-board.jpg",
+        "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-calendar.jpg",
         "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-stats.jpg",
-        "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-sankey.jpg",
-        "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-cards.jpg",
-        "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-map.jpg",
         "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-dark.jpg",
         "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-mobile.jpg"
       ],
       "de": {
         "subtitle": "Webanwendung zur Verwaltung von Bewerbungen von der ersten Kontaktaufnahme bis zur Antwort",
         "highlights": [
-          "Status-Workflow, Art der Bewerbung (Stelle, Initiativ oder Vermittler), Favoriten, Live-Suche und Filter-Menü mit Zählern",
+          "Status-Workflow, Art der Bewerbung (Stelle, Initiativ oder Vermittler), Favoriten, Priorität, Checkliste pro Bewerbung, Live-Suche und gespeicherte Ansichten mit Zählern",
+          "Fünf Seiten: Übersicht mit Heute-Panel, Bewerbungen, Kalender für Gespräche, Nachfasstermine und Aufgaben, Dokumente und Statistik",
           "Liste, Kacheln, Board mit Drag and Drop und Karte (Leaflet) mit ungefähren Entfernungen zu den Firmenstandorten",
-          "Detailansicht mit Statusleiste, Verlauf und Dokumenten (PDFs und Bilder im Viewer) sowie Statistik mit Sankey-Diagramm",
-          "Konfigurierbare Felder, Import von Firmenlisten (CSV, XLSX, ODS, JSON) mit Vorschau, CSV- und Kalender-Export",
-          "Überarbeitetes Design in Hell und Dunkel, Papierkorb mit Rückgängig, tägliche Backups, Oberfläche auf Deutsch und Englisch",
-          "Automatisierte Tests mit Vitest und End-to-End-Tests im Browser",
+          "Detailansicht mit Statusleiste, Verlauf und Dokumenten (PDFs und Bilder im Viewer), Statistik mit Sankey-Diagramm als Tabelle, SVG, PNG und CSV",
+          "Konfigurierbare Felder, Import von Firmenlisten (CSV, XLSX, ODS, JSON) mit Vorschau, CSV- und Kalender-Export (.ics), Backups",
+          "Hell und Dunkel, Deutsch und Englisch, WCAG-AA-Kontrast, Layout für Smartphones, Papierkorb mit Rückgängig",
+          "Automatisierte Tests auf drei Ebenen (Django, Vitest, Playwright), GitHub Actions führt sie bei jedem Push aus",
           "Als Windows-Paket zum Herunterladen mit Startprogramm, ein Server liefert Oberfläche und API"
         ]
       },
       "en": {
         "subtitle": "Web app for tracking job applications from first contact to the final answer",
         "highlights": [
-          "Status workflow, application type (posting, unsolicited or agency), favorites, live search and a filter menu with counters",
+          "Status workflow, application type (posting, unsolicited or agency), favorites, priority, a checklist per application, live search and saved views with counters",
+          "Five pages: an overview with a Today panel, the applications, a calendar for interviews, follow-ups and tasks, documents and statistics",
           "List, card, board with drag and drop, and map view (Leaflet) with approximate distances to company locations",
-          "Detail view with status bar, history and documents (PDFs and images in a viewer), plus statistics with a Sankey diagram",
-          "Configurable fields, company list import (CSV, XLSX, ODS, JSON) with preview, CSV and calendar export",
-          "Reworked design in light and dark, trash with undo, daily backups, German and English interface",
-          "Automated tests with Vitest and end-to-end tests in the browser",
+          "Detail view with status bar, history and documents (PDFs and images in a viewer), statistics with a Sankey diagram as a table, SVG, PNG and CSV",
+          "Configurable fields, company list import (CSV, XLSX, ODS, JSON) with preview, CSV and calendar export (.ics), backups",
+          "Light and dark, German and English, WCAG AA contrast, a layout for phones, trash with undo",
+          "Automated tests on three levels (Django, Vitest, Playwright), run by GitHub Actions on every push",
           "Available as a Windows package with a start program, one server delivers the interface and the API"
         ]
       }
