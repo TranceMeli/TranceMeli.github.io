@@ -28,6 +28,54 @@
   ],
   "projects": [
     {
+      "id": "messenger",
+      "title": "Messenger",
+      "category": "webapps",
+      "tech": [
+        "C#",
+        "ASP.NET Core",
+        "SignalR",
+        "Entity Framework Core",
+        "PostgreSQL",
+        "Vue 3",
+        "TypeScript",
+        "Pinia"
+      ],
+      "repo": "https://raw.githubusercontent.com/TranceMeli/Messenger",
+      "demo": null,
+      "screenshots": [
+        "https://raw.githubusercontent.com/TranceMeli/Messenger/HEAD/docs/screenshots/readme/chat-light.png",
+        "https://raw.githubusercontent.com/TranceMeli/Messenger/HEAD/docs/screenshots/readme/onboarding.png",
+        "https://raw.githubusercontent.com/TranceMeli/Messenger/HEAD/docs/screenshots/readme/groups.png",
+        "https://raw.githubusercontent.com/TranceMeli/Messenger/HEAD/docs/screenshots/readme/chat-dark.png",
+        "https://raw.githubusercontent.com/TranceMeli/Messenger/HEAD/docs/screenshots/readme/search.png",
+        "https://raw.githubusercontent.com/TranceMeli/Messenger/HEAD/docs/screenshots/readme/chat-mobile.png",
+        "https://raw.githubusercontent.com/TranceMeli/Messenger/HEAD/docs/screenshots/readme/settings.png"
+      ],
+      "de": {
+        "subtitle": "Community-Messenger, der Menschen anhand ihrer Interessen in kleine, dauerhafte Gruppen bringt",
+        "highlights": [
+          "Matching: Nutzer wählen Interessen, ein Matching-Dienst ordnet sie Gruppen zu und erklärt, warum sie dort gelandet sind",
+          "Echtzeit-Chat mit SignalR in Gruppen und privat, mit Zustell- und Lesestatus, Antworten, Reaktionen, Bildern und Dateien sowie Suche über Chats, Namen und Dateinamen",
+          "Rollen (Mitglied, Moderator, Admin), Blockieren, Melden und Moderation, die Berechtigungen setzt immer der Server durch",
+          "Schichtenarchitektur (Domain, Application, Infrastructure, API), Architekturentscheidungen als ADRs und UML-Diagramme dokumentiert",
+          "Deutsch und Englisch, Hell und Dunkel, Push-Nachrichten ohne Nachrichtentext und Datenschutz-Einstellungen",
+          "1.444 automatisierte Tests: 844 Backend (xUnit gegen PostgreSQL), 567 Frontend (Vitest) und 33 End-to-End (Playwright)"
+        ]
+      },
+      "en": {
+        "subtitle": "Community messenger that brings people into small, lasting groups based on their interests",
+        "highlights": [
+          "Matching: users pick interests, a matching service places them in groups and explains why they ended up there",
+          "Real-time chat with SignalR in groups and in private, with delivery and read status, replies, reactions, images and files, and search across chats, names and file names",
+          "Roles (member, moderator, admin), blocking, reporting and moderation, permissions are always enforced by the server",
+          "Layered architecture (Domain, Application, Infrastructure, API), architecture decisions documented as ADRs and UML diagrams",
+          "German and English, light and dark, push notifications without the message text and privacy settings",
+          "1,444 automated tests: 844 backend (xUnit against PostgreSQL), 567 frontend (Vitest) and 33 end-to-end (Playwright)"
+        ]
+      }
+    },
+    {
       "id": "checkin",
       "title": "CheckIn 3.0",
       "category": "webapps",
@@ -331,26 +379,26 @@
       "de": {
         "subtitle": "Webanwendung zur Verwaltung von Bewerbungen von der ersten Kontaktaufnahme bis zur Antwort",
         "highlights": [
-          "Status-Workflow, Art der Bewerbung (Stelle, Initiativ oder Vermittler), Favoriten, Priorität, Checkliste pro Bewerbung, Live-Suche und gespeicherte Ansichten mit Zählern",
+          "Status-Workflow von geplant über beworben und Gespräch bis Zusage, Absage, Ghosting oder zurückgezogen, dazu Art der Bewerbung, Favoriten, Priorität, Checkliste und gespeicherte Ansichten",
           "Fünf Seiten: Übersicht mit Heute-Panel, Bewerbungen, Kalender für Gespräche, Nachfasstermine und Aufgaben, Dokumente und Statistik",
           "Liste, Kacheln, Board mit Drag and Drop und Karte (Leaflet) mit ungefähren Entfernungen zu den Firmenstandorten",
-          "Detailansicht mit Statusleiste, Verlauf und Dokumenten (PDFs und Bilder im Viewer), Statistik mit Sankey-Diagramm als Tabelle, SVG, PNG und CSV",
+          "Detailansicht mit Statusleiste, Verlauf und Dokumenten (PDFs und Bilder im Viewer), Statistik mit Antwortquote, Sankey-Diagramm und einer Tabelle mit dem Stand jeder Bewerbung",
           "Konfigurierbare Felder, Import von Firmenlisten (CSV, XLSX, ODS, JSON) mit Vorschau, CSV- und Kalender-Export (.ics), Backups",
           "Hell und Dunkel, Deutsch und Englisch, WCAG-AA-Kontrast, Layout für Smartphones, Papierkorb mit Rückgängig",
-          "Automatisierte Tests auf drei Ebenen (Django, Vitest, Playwright), GitHub Actions führt sie bei jedem Push aus",
+          "Automatisierte Tests auf drei Ebenen (Django, Vitest, Playwright in Edge, Chromium, Firefox und WebKit), GitHub Actions führt sie bei jedem Push aus",
           "Als Windows-Paket zum Herunterladen mit Startprogramm, ein Server liefert Oberfläche und API"
         ]
       },
       "en": {
         "subtitle": "Web app for tracking job applications from first contact to the final answer",
         "highlights": [
-          "Status workflow, application type (posting, unsolicited or agency), favorites, priority, a checklist per application, live search and saved views with counters",
+          "Status workflow from planned through applied and interview to offer, rejected, ghosted or withdrawn, plus application type, favorites, priority, a checklist and saved views",
           "Five pages: an overview with a Today panel, the applications, a calendar for interviews, follow-ups and tasks, documents and statistics",
           "List, card, board with drag and drop, and map view (Leaflet) with approximate distances to company locations",
-          "Detail view with status bar, history and documents (PDFs and images in a viewer), statistics with a Sankey diagram as a table, SVG, PNG and CSV",
+          "Detail view with status bar, history and documents (PDFs and images in a viewer), statistics with response rate, a Sankey diagram and a table with the state of every application",
           "Configurable fields, company list import (CSV, XLSX, ODS, JSON) with preview, CSV and calendar export (.ics), backups",
           "Light and dark, German and English, WCAG AA contrast, a layout for phones, trash with undo",
-          "Automated tests on three levels (Django, Vitest, Playwright), run by GitHub Actions on every push",
+          "Automated tests on three levels (Django, Vitest, Playwright in Edge, Chromium, Firefox and WebKit), run by GitHub Actions on every push",
           "Available as a Windows package with a start program, one server delivers the interface and the API"
         ]
       }
@@ -468,33 +516,37 @@
       "status": "wip",
       "screenshots": [
         "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/startseite.png",
-        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/ueber-das-restaurant.png",
-        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/reservierung.png",
-        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/kontakt.png",
+        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/schnellreservierung.png",
+        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/buchung-schritt1.png",
+        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/buchung-schritt2.png",
+        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/buchung-schritt3.png",
         "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/speisekarte.png",
         "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/standorte.png",
+        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/mobil-buchung.png",
         "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/mobil.png"
       ],
       "de": {
         "subtitle": "Fiktive vegane Restaurant-Website mit Tischreservierung",
         "highlights": [
-          "Startseite, Speisekarte mit Kategorie-Filter, Kontaktbereich sowie Impressum und Datenschutz",
+          "Startseite mit Schnellreservierung im Hero, Info-Streifen mit den heutigen Öffnungszeiten, Küchen-Abschnitt, Speisekarte mit Kategorie-Filter und Kontaktbereich",
           "Standorte-Seite mit interaktiver Karte (Leaflet, OpenStreetMap)",
-          "Reservierungsformular mit Validierung im Frontend und erneuter Prüfung im Django-Backend, Fehler direkt am Feld",
+          "Buchungsflow in drei Schritten ohne Seitenwechsel: freie Zeiten in Echtzeit vom Backend, Wünsche, Bestätigung mit Kalenderdatei (.ics)",
+          "Validierung im Frontend und erneut im Django-Backend, Fehler direkt am Feld, Bestätigung per E-Mail, Erinnerung am Vortag und Stornierung per Link ohne Login",
           "Datenschutzfreundlich: lokal eingebundene Schrift, keine Cookies, kein Tracking",
-          "Eigenes Logo, Farbsystem auf HSL-Basis, schrumpfender Header und responsives Layout mit Hamburger-Menü",
-          "Barrierefrei nach WCAG AA mit sichtbarem Tastaturfokus und 49 automatisierten Tests (Vitest, Django)"
+          "Eigenes Logo, Farbsystem auf HSL-Basis, responsives Layout mit Hamburger-Menü sowie Reservieren-Button und feste Leiste auf dem Handy",
+          "Barrierefrei nach WCAG AA mit sichtbarem Tastaturfokus und 79 automatisierten Tests (61 Vitest, 18 Django)"
         ]
       },
       "en": {
         "subtitle": "Fictional vegan restaurant website with table reservations",
         "highlights": [
-          "Home page, menu with category filter, contact section, plus imprint and privacy pages",
+          "Home page with quick booking in the hero, an info strip with today's opening hours, a kitchen section, a menu with category filter and a contact area",
           "Locations page with an interactive map (Leaflet, OpenStreetMap)",
-          "Reservation form with frontend validation and a second check in the Django backend, errors shown right at the field",
-          "Privacy-friendly: locally hosted font, no cookies, no tracking",
-          "Custom logo, HSL-based color system, shrinking header and responsive layout with hamburger menu",
-          "Accessible to WCAG AA with visible keyboard focus and 49 automated tests (Vitest, Django)"
+          "Three-step booking flow without a page change: free times from the backend in real time, special requests, confirmation with a calendar file (.ics)",
+          "Validation in the frontend and again in the Django backend, errors at the field, confirmation by e-mail, a reminder the day before and cancellation by link without a login",
+          "Privacy friendly: locally hosted font, no cookies, no tracking",
+          "Own logo, HSL-based color system, responsive layout with a hamburger menu, plus a Reserve button and a fixed bar on phones",
+          "Accessible to WCAG AA with visible keyboard focus and 79 automated tests (61 Vitest, 18 Django)"
         ]
       }
     },
@@ -1178,29 +1230,37 @@
         "Python",
         "SQL",
         "SQLite",
+        "pandas",
         "Plotly",
         "Jupyter"
       ],
       "repo": "https://github.com/TranceMeli/USNamesAnalysis",
-      "demo": null,
+      "demo": "https://trancemeli.github.io/USNamesAnalysis/",
       "screenshots": [
-        "https://raw.githubusercontent.com/TranceMeli/USNamesAnalysis/HEAD/assets/image.png",
-        "https://raw.githubusercontent.com/TranceMeli/USNamesAnalysis/HEAD/assets/dashboard_names.png"
+        "https://raw.githubusercontent.com/TranceMeli/USNamesAnalysis/HEAD/assets/case_study.png",
+        "https://raw.githubusercontent.com/TranceMeli/USNamesAnalysis/HEAD/assets/dashboard_names.png",
+        "https://raw.githubusercontent.com/TranceMeli/USNamesAnalysis/HEAD/assets/image.png"
       ],
       "de": {
         "subtitle": "Explorative Analyse und interaktives Dashboard zu US-Babynamen (1880–2014)",
         "highlights": [
           "Daten aus einer SQLite-Datenbank, ausgewertet mit Python, SQL und Plotly",
           "Beliebteste Vornamen über den gesamten Zeitraum",
-          "Entwicklung der Namen im Zeitverlauf und regionale Unterschiede zwischen den US-Staaten"
+          "Entwicklung der Namen im Zeitverlauf und regionale Unterschiede zwischen den US-Staaten",
+          "Fallstudie und interaktives Dashboard in den Farben der US-Flagge, live auf GitHub Pages",
+          "Abfragen direkt per SQL auf rund 5,6 Millionen Zeilen, die Tabellen werden nie komplett in den Speicher geladen",
+          "Alle Zahlen und Erkenntnisse werden beim Notebook-Lauf aus den Daten berechnet"
         ]
       },
       "en": {
         "subtitle": "Exploratory analysis and interactive dashboard on US baby name trends (1880–2014)",
         "highlights": [
-          "Data queried from a SQLite database and analyzed with Python, SQL and Plotly",
-          "Most popular names across the entire period",
-          "Name trends over time and regional differences between US states"
+          "Data from a SQLite database, analyzed with Python, SQL and Plotly",
+          "Most popular first names over the whole period",
+          "How names develop over time and regional differences between the US states",
+          "Case study and interactive dashboard in the colors of the US flag, live on GitHub Pages",
+          "Queries run directly in SQL on about 5.6 million rows, the tables are never loaded into memory in full",
+          "All numbers and insights are calculated from the data when the notebook runs"
         ]
       }
     },
@@ -1238,6 +1298,10 @@
       "category": "data",
       "tech": [
         "Python",
+        "pandas",
+        "Plotly",
+        "Matplotlib",
+        "Seaborn",
         "Jupyter"
       ],
       "repo": "https://github.com/TranceMeli/Spotify",
@@ -1249,14 +1313,18 @@
         "subtitle": "Analyse der meistgestreamten Spotify-Songs 2023",
         "highlights": [
           "Kaggle-Datensatz mit 953 Songs und 24 Variablen",
-          "Fokus auf musikalische Merkmale wie Tonart, Modus, BPM, Danceability und Energy"
+          "Fokus auf musikalische Merkmale wie Tonart, Modus, BPM, Danceability und Energy",
+          "Interaktives Dashboard in Spotify-Grün mit Kernaussage, Kennzahlen und fünf Diagrammen mit datengetriebenen Erkenntnissen, wahlweise hell oder dunkel",
+          "Als eigenständige HTML-Datei und als PDF"
         ]
       },
       "en": {
         "subtitle": "Analysis of the most streamed Spotify songs of 2023",
         "highlights": [
           "Kaggle dataset with 953 songs and 24 variables",
-          "Focus on musical features such as key, mode, BPM, danceability and energy"
+          "Focus on musical features such as key, mode, BPM, danceability and energy",
+          "Interactive dashboard in Spotify green with a key takeaway, KPIs and five charts with data-driven insights, in light or dark",
+          "As a standalone HTML file and as a PDF"
         ]
       }
     },
