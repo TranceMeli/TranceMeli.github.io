@@ -28,6 +28,57 @@
   ],
   "projects": [
     {
+      "id": "crowpay",
+      "title": "CrowPay",
+      "category": "webapps",
+      "tech": [
+        "Java 21",
+        "Spring Boot",
+        "Spring Security",
+        "PostgreSQL",
+        "Flyway",
+        "React",
+        "TypeScript",
+        "Playwright"
+      ],
+      "repo": "https://github.com/TranceMeli/CrowPay",
+      "demo": null,
+      "status": "wip",
+      "screenshots": [
+        "https://raw.githubusercontent.com/TranceMeli/CrowPay/HEAD/docs/screenshots/crowpay-preview.png",
+        "https://raw.githubusercontent.com/TranceMeli/CrowPay/HEAD/docs/screenshots/mvp-acceptance-wallet.png",
+        "https://raw.githubusercontent.com/TranceMeli/CrowPay/HEAD/docs/screenshots/crowpay-demo-payment-review.png",
+        "https://raw.githubusercontent.com/TranceMeli/CrowPay/HEAD/docs/screenshots/mvp-acceptance-requests.png",
+        "https://raw.githubusercontent.com/TranceMeli/CrowPay/HEAD/docs/screenshots/mvp-acceptance-company.png",
+        "https://raw.githubusercontent.com/TranceMeli/CrowPay/HEAD/docs/screenshots/mvp-acceptance-ledger.png",
+        "https://raw.githubusercontent.com/TranceMeli/CrowPay/HEAD/docs/screenshots/mvp-acceptance-activity.png"
+      ],
+      "de": {
+        "subtitle": "Simulierte EUR-Zahlungsplattform mit Wallets, Gutscheinen, Zahlungsanfragen und Doppelbuchung",
+        "highlights": [
+          "Private und Firmen-Wallets, Gutscheine, Überweisungen, Checkout und Zahlungsanfragen, ein reines Lernprojekt mit fiktiven Daten und Banken",
+          "Buchführung mit doppelter Buchung in PostgreSQL: ausgeglichene Buchungen, unveränderliche Einträge, idempotente Buchungs-IDs und Abgleich aller Salden",
+          "Sicherheit: kurzlebige RSA-signierte JWTs, rotierende HttpOnly-Refresh-Cookies mit Erkennung wiederverwendeter Tokens, CSRF-Schutz, Argon2id und Anmeldelimits",
+          "Händler-Anträge mit Prüfung, simulierte Auszahlungen, Sperren, Zahlungslimits und Audit-Protokoll im Admin-Bereich",
+          "Schema-Migrationen mit Flyway, Hibernate prüft die Tabellen beim Start gegen die Entitäten, gleichzeitige Entscheidungen sind durch Zeilensperren abgesichert",
+          "Backend-Integrationstests gegen PostgreSQL (30 laut Testbericht) und Playwright-Browsertests, dazu ein reproduzierbarer Abnahmelauf mit dokumentierten Ergebnissen",
+          "Ausführliche Dokumentation mit Tutorial, API- und Konfigurationsreferenz, Architekturerklärung und Changelog"
+        ]
+      },
+      "en": {
+        "subtitle": "Simulated EUR payment platform with wallets, vouchers, payment requests and a double-entry ledger",
+        "highlights": [
+          "Personal and company wallets, vouchers, transfers, checkout and payment requests, a learning project with fictional data and banks",
+          "Double-entry ledger in PostgreSQL: balanced postings, immutable entries, idempotent posting IDs and a reconciliation of all balances",
+          "Security: short-lived RSA-signed JWTs, rotating HttpOnly refresh cookies with reuse detection, CSRF protection, Argon2id and login rate limits",
+          "Merchant applications with review, simulated payouts, blocks, payment limits and an audit trail in the admin area",
+          "Schema migrations with Flyway, Hibernate validates the tables against the entities at startup, concurrent decisions are protected by row locks",
+          "Backend integration tests against PostgreSQL (30 according to the test report) and Playwright browser tests, plus a reproducible acceptance run with documented results",
+          "Extensive documentation with a tutorial, API and configuration references, an architecture explanation and a changelog"
+        ]
+      }
+    },
+    {
       "id": "messenger",
       "title": "Messenger",
       "category": "webapps",
@@ -106,7 +157,7 @@
           "Responsive Oberfläche mit fließenden Größen, auf Tablet und Smartphone mit Tab-Leiste unten",
           "Oberfläche auf Deutsch und Englisch, umschaltbar im Kopfbereich, inklusive Diagramme, Datumsformate und Rechtsseiten",
           "JWT mit Refresh-Token-Rotation, CSV- und PDF-Export sowie Impressum und Datenschutzseite",
-          "366 automatisierte Tests (105 Backend, 225 Frontend, 36 End-to-End, darunter 18 Barrierefreiheits-Prüfungen)"
+          "367 automatisierte Tests (105 Backend, 226 Frontend, 36 End-to-End, darunter 18 Barrierefreiheits-Prüfungen)"
         ]
       },
       "en": {
@@ -117,7 +168,7 @@
           "Responsive interface with fluid sizing, bottom tab bar on tablets and phones",
           "German and English interface with a switch in the header, including charts, date formats and legal pages",
           "JWT with refresh token rotation, CSV and PDF export, plus imprint and privacy pages",
-          "366 automated tests (105 backend, 225 frontend, 36 end-to-end, 18 of them accessibility checks)"
+          "367 automated tests (105 backend, 226 frontend, 36 end-to-end, 18 of them accessibility checks)"
         ]
       },
       "cvOrder": 1
