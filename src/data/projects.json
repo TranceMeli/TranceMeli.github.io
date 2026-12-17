@@ -157,7 +157,7 @@
           "Responsive Oberfläche mit fließenden Größen, auf Tablet und Smartphone mit Tab-Leiste unten",
           "Oberfläche auf Deutsch und Englisch, umschaltbar im Kopfbereich, inklusive Diagramme, Datumsformate und Rechtsseiten",
           "JWT mit Refresh-Token-Rotation, CSV- und PDF-Export sowie Impressum und Datenschutzseite",
-          "367 automatisierte Tests (105 Backend, 226 Frontend, 36 End-to-End, darunter 18 Barrierefreiheits-Prüfungen)"
+          "376 automatisierte Tests (113 Backend, 227 Frontend, 36 End-to-End, darunter 18 Barrierefreiheits-Prüfungen), Ergebnisse, Abdeckung und Verlauf im Live-Test-Dashboard auf GitHub Pages"
         ]
       },
       "en": {
@@ -168,7 +168,7 @@
           "Responsive interface with fluid sizing, bottom tab bar on tablets and phones",
           "German and English interface with a switch in the header, including charts, date formats and legal pages",
           "JWT with refresh token rotation, CSV and PDF export, plus imprint and privacy pages",
-          "367 automated tests (105 backend, 226 frontend, 36 end-to-end, 18 of them accessibility checks)"
+          "376 automated tests (113 backend, 227 frontend, 36 end-to-end, 18 of them accessibility checks), results, coverage and history in a live test dashboard on GitHub Pages"
         ]
       },
       "cvOrder": 1
@@ -257,7 +257,8 @@
           "Rollen (Admin, Manager, User) mit Moderation, dazu Kommentare, öffentliches Gästebuch und Emojis",
           "Neues Design in Indigo und Pink mit eigener Dunkel-Palette, die der Systemeinstellung folgt, und barrierefreien Formularen",
           "Demo-Modus mit Beispieldaten für Fotos, GIFs und Texte",
-          "103 automatisierte Tests (xUnit, Vitest) sowie End-to-End-Tests mit Playwright"
+          "191 automatisierte Tests (80 Backend mit xUnit, 99 Frontend mit Vitest, 12 End-to-End mit Playwright, vier davon Barrierefreiheits-Scans), 95 % Backend- und 87 % Frontend-Abdeckung",
+          "Allure-Report und Test-Dashboard live auf GitHub Pages, Desktop-Starter für Backend und Frontend"
         ]
       },
       "en": {
@@ -269,7 +270,8 @@
           "Roles (Admin, Manager, User) with moderation, plus comments, a public guestbook and emojis",
           "New design in indigo and pink with its own dark palette that follows the system setting, and accessible forms",
           "Demo mode with sample data for photos, GIFs and texts",
-          "103 automated tests (xUnit, Vitest) plus end-to-end tests with Playwright"
+          "191 automated tests (80 backend with xUnit, 99 frontend with Vitest, 12 end-to-end with Playwright, four of them accessibility scans), 95% backend and 87% frontend coverage",
+          "Allure report and test dashboard live on GitHub Pages, a desktop launcher for backend and frontend"
         ]
       }
     },
@@ -425,7 +427,8 @@
         "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-calendar.jpg",
         "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-stats.jpg",
         "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-dark.jpg",
-        "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-mobile.jpg"
+        "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/preview-mobile.jpg",
+        "https://raw.githubusercontent.com/TranceMeli/ApplicationTracker/HEAD/frontend/src/assets/screenshot/dashboard.jpg"
       ],
       "de": {
         "subtitle": "Webanwendung zur Verwaltung von Bewerbungen von der ersten Kontaktaufnahme bis zur Antwort",
@@ -436,7 +439,7 @@
           "Detailansicht mit Statusleiste, Verlauf und Dokumenten (PDFs und Bilder im Viewer), Statistik mit Antwortquote, Sankey-Diagramm und einer Tabelle mit dem Stand jeder Bewerbung",
           "Konfigurierbare Felder, Import von Firmenlisten (CSV, XLSX, ODS, JSON) mit Vorschau, CSV- und Kalender-Export (.ics), Backups",
           "Hell und Dunkel, Deutsch und Englisch, WCAG-AA-Kontrast, Layout für Smartphones, Papierkorb mit Rückgängig",
-          "Automatisierte Tests auf drei Ebenen (Django, Vitest, Playwright in Edge, Chromium, Firefox und WebKit), GitHub Actions führt sie bei jedem Push aus",
+          "Automatisierte Tests auf drei Ebenen (Django, Vitest, Playwright in Edge, Chromium, Firefox und WebKit), GitHub Actions führt sie bei jedem Push aus und veröffentlicht ein Allure-Test-Dashboard auf GitHub Pages",
           "Als Windows-Paket zum Herunterladen mit Startprogramm, ein Server liefert Oberfläche und API"
         ]
       },
@@ -449,7 +452,7 @@
           "Detail view with status bar, history and documents (PDFs and images in a viewer), statistics with response rate, a Sankey diagram and a table with the state of every application",
           "Configurable fields, company list import (CSV, XLSX, ODS, JSON) with preview, CSV and calendar export (.ics), backups",
           "Light and dark, German and English, WCAG AA contrast, a layout for phones, trash with undo",
-          "Automated tests on three levels (Django, Vitest, Playwright in Edge, Chromium, Firefox and WebKit), run by GitHub Actions on every push",
+          "Automated tests on three levels (Django, Vitest, Playwright in Edge, Chromium, Firefox and WebKit), run by GitHub Actions on every push, which also publishes an Allure test dashboard on GitHub Pages",
           "Available as a Windows package with a start program, one server delivers the interface and the API"
         ]
       }
@@ -521,32 +524,38 @@
         "https://raw.githubusercontent.com/TranceMeli/OrganizeMe/HEAD/docs/screenshots/notebook.png",
         "https://raw.githubusercontent.com/TranceMeli/OrganizeMe/HEAD/docs/screenshots/notebook-dark.png",
         "https://raw.githubusercontent.com/TranceMeli/OrganizeMe/HEAD/docs/screenshots/drawing.png",
+        "https://raw.githubusercontent.com/TranceMeli/OrganizeMe/HEAD/docs/screenshots/book-closed.png",
         "https://raw.githubusercontent.com/TranceMeli/OrganizeMe/HEAD/docs/screenshots/todos.png",
         "https://raw.githubusercontent.com/TranceMeli/OrganizeMe/HEAD/docs/screenshots/code.png",
-        "https://raw.githubusercontent.com/TranceMeli/OrganizeMe/HEAD/docs/screenshots/narrow.png"
+        "https://raw.githubusercontent.com/TranceMeli/OrganizeMe/HEAD/docs/screenshots/calendar-week.png",
+        "https://raw.githubusercontent.com/TranceMeli/OrganizeMe/HEAD/docs/screenshots/links.png",
+        "https://raw.githubusercontent.com/TranceMeli/OrganizeMe/HEAD/docs/screenshots/narrow.png",
+        "https://raw.githubusercontent.com/TranceMeli/OrganizeMe/HEAD/docs/screenshots/test-dashboard.png"
       ],
       "de": {
         "subtitle": "Persönlicher Organizer als lokale Webanwendung im Look eines Leder-Tagebuchs",
         "highlights": [
-          "Vier Module als Registerreiter am Buchrand: Notizbuch (Rich Text oder Markdown mit Live-Vorschau), Zeichnen, Todos und Code-Snippets",
-          "Oberfläche wie ein aufgeschlagenes Tagebuch mit zwei Seiten und Lesezeichen; Buchgröße per Ecke verstellbar, Farben passen sich dem aktiven Werkzeug an",
+          "Sechs Module als Registerreiter am Buchrand: Notizbuch (Rich Text oder Markdown mit Live-Vorschau), Zeichnen, Todos, Code-Snippets, Kalender und Links, die Werkzeuge lassen sich ein- und ausblenden",
+          "Oberfläche wie ein aufgeschlagenes Tagebuch mit zwei Seiten und Lesezeichen, das Buch lässt sich zuklappen, Buchgröße per Ecke verstellbar, Farben passen sich dem aktiven Werkzeug an",
+          "Kalender mit Monats-, Wochen- und Agenda-Ansicht, Termine als reiner Text ohne Zeitzonenfehler, Links nur als http(s)",
           "Tag-/Nachtmodus, Buchgröße, Werkzeug und Modus bleiben im Browser gespeichert",
-          "Automatisches Speichern pro Eintrag, Löschen mit Bestätigungsdialog in der App",
+          "Automatisches Speichern pro Eintrag mit Statusanzeige, Löschen mit Bestätigungsdialog in der App",
           "Modulare Struktur: Komponenten, Services und Pinia-Stores je Modul",
           "Barrierefrei nach WCAG AA mit Tastaturkürzeln, auf schmalen Bildschirmen wird jeweils eine Buchseite gezeigt",
-          "Automatisierte Tests für API, Komponenten und Browser mit CI-Workflow und automatischer Barrierefreiheitsprüfung (axe)"
+          "Automatisierte Tests für API, Komponenten und Browser (Chromium, Firefox, WebKit) mit CI-Workflow, Barrierefreiheitsprüfung (axe) und einem Allure-Test-Dashboard auf GitHub Pages"
         ]
       },
       "en": {
         "subtitle": "Personal organizer as a local web app, styled as a leather-bound diary",
         "highlights": [
-          "Four modules as index tabs on the page edge: notebook (rich text or Markdown with live preview), drawing, todos and code snippets",
-          "Interface like an open diary with two pages and a ribbon bookmark; resizable book, colors follow the active tool",
-          "Day/night mode; book size, active tool and mode are remembered in the browser",
-          "Auto-save per item, in-app confirmation dialog before deleting",
+          "Six modules as tabs on the edge of the book: notebook (rich text or Markdown with live preview), drawing, todos, code snippets, calendar and links, the tools can be switched on and off",
+          "Interface like an open diary with two pages and bookmarks, the book can be closed, resized by its corner, and the colors follow the active tool",
+          "Calendar with month, week and agenda views, dates stored as plain text so no time zone can move an event, links accepted as http(s) only",
+          "Day and night mode, book size, tool and mode are remembered in the browser",
+          "Autosave per entry with a status indicator, deleting with a confirmation dialog in the app",
           "Modular structure: components, services and Pinia stores per module",
-          "Accessible to WCAG AA with keyboard shortcuts, on narrow screens one book page is shown at a time",
-          "Automated tests for the API, components and browser with a CI workflow and an automatic accessibility scan (axe)"
+          "Accessible to WCAG AA with keyboard shortcuts, narrow screens show one page of the book at a time",
+          "Automated tests for the API, components and browsers (Chromium, Firefox, WebKit) with a CI workflow, an accessibility scan (axe) and an Allure test dashboard on GitHub Pages"
         ]
       }
     },
