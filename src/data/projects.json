@@ -28,6 +28,60 @@
   ],
   "projects": [
     {
+      "id": "athena",
+      "title": "Athena",
+      "category": "webapps",
+      "tech": [
+        "ASP.NET Core 10",
+        "Entity Framework Core",
+        "PostgreSQL",
+        "Nuxt 4",
+        "Vue 3",
+        "TypeScript",
+        "SCSS",
+        "Docker Compose",
+        "Playwright"
+      ],
+      "repo": "https://github.com/TranceMeli/Athena",
+      "demo": null,
+      "status": "wip",
+      "screenshots": [
+        "https://raw.githubusercontent.com/TranceMeli/Athena/HEAD/docs/screenshots/home.png",
+        "https://raw.githubusercontent.com/TranceMeli/Athena/HEAD/docs/screenshots/profile.png",
+        "https://raw.githubusercontent.com/TranceMeli/Athena/HEAD/docs/screenshots/studio-overview.png",
+        "https://raw.githubusercontent.com/TranceMeli/Athena/HEAD/docs/screenshots/studio-works.png",
+        "https://raw.githubusercontent.com/TranceMeli/Athena/HEAD/docs/screenshots/upload-wizard.png",
+        "https://raw.githubusercontent.com/TranceMeli/Athena/HEAD/docs/screenshots/studio-inbox.png",
+        "https://raw.githubusercontent.com/TranceMeli/Athena/HEAD/docs/screenshots/account.png",
+        "https://raw.githubusercontent.com/TranceMeli/Athena/HEAD/docs/screenshots/preferences.png",
+        "https://raw.githubusercontent.com/TranceMeli/Athena/HEAD/docs/screenshots/test-dashboard.png"
+      ],
+      "de": {
+        "subtitle": "Plattform für kreative Portfolios mit Profilen, Werken, Entdecken-Seite und Studio-Bereich",
+        "highlights": [
+          "Öffentliche Profile und Werke (Bilder und Audio) mit Sichtbarkeitsstufen und Freundeslink, Entdecken-Seite mit Filtern, Zoom-Ansicht und Audio-Player",
+          "Studio mit Upload-Assistent, Sammlungen und Serien, Highlights, Favoriten und Follows sowie Kommentaren mit Moderation und Anfrageformular",
+          "Sicherheit: JWT und rotierende Refresh-Tokens in HttpOnly-Cookies, CSRF-Schutz, Zwei-Faktor-Anmeldung (TOTP), Sicherheitsprotokoll und beschränkte Anmeldeversuche",
+          "Datenschutz: Konto löschen, Datenexport als ZIP, Aufräumjob für verwaiste Medien, Bilder werden geprüft, neu gespeichert und von EXIF- und GPS-Daten befreit",
+          "Modulare Architektur mit Feature-Ordnern, deren Grenzen ein Architekturtest absichert, PostgreSQL mit EF-Core-Migrationen und Docker Compose für die Infrastruktur",
+          "Eigenes Design-System mit Tokens in SCSS, Dunkel- und Hellmodus, Barrierefreiheit mit axe-Prüfungen",
+          "589 automatisierte Tests (2 Architektur, 185 Unit, 186 Integration gegen echtes PostgreSQL, 133 Vitest, 83 Playwright), dazu Allure-Report und Test-Dashboard live auf GitHub Pages"
+        ]
+      },
+      "en": {
+        "subtitle": "Platform for creative portfolios with profiles, works, a Discover page and a studio area",
+        "highlights": [
+          "Public profiles and works (images and audio) with visibility levels and a friend link, a Discover page with filters, a zoom viewer and an audio player",
+          "Studio with an upload wizard, collections and series, highlights, favorites and follows, plus comments with moderation and an inquiry form",
+          "Security: JWT and rotating refresh tokens in HttpOnly cookies, CSRF protection, two-step verification (TOTP), a security log and limited sign-in attempts",
+          "Privacy: account deletion, a ZIP data export, a cleanup job for orphaned media, images are checked, re-saved and stripped of EXIF and GPS data",
+          "Modular architecture with feature folders whose boundaries an architecture test enforces, PostgreSQL with EF Core migrations and Docker Compose for the infrastructure",
+          "Own design system with SCSS tokens, dark and light mode, accessibility checked with axe",
+          "589 automated tests (2 architecture, 185 unit, 186 integration against a real PostgreSQL, 133 Vitest, 83 Playwright), plus an Allure report and a test dashboard live on GitHub Pages"
+        ]
+      }
+    },
+    {
       "id": "crowpay",
       "title": "CrowPay",
       "category": "webapps",
@@ -576,37 +630,39 @@
       "status": "wip",
       "screenshots": [
         "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/startseite.png",
-        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/schnellreservierung.png",
+        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/standortkarten.png",
+        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/speisekarte.png",
+        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/standorte.png",
         "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/buchung-schritt1.png",
         "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/buchung-schritt2.png",
         "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/buchung-schritt3.png",
-        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/speisekarte.png",
-        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/standorte.png",
-        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/mobil-buchung.png",
-        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/mobil.png"
+        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/mobil.png",
+        "https://raw.githubusercontent.com/TranceMeli/RestaurantWebsite/HEAD/docs/screenshots/mobil-buchung.png"
       ],
       "de": {
-        "subtitle": "Fiktive vegane Restaurant-Website mit Tischreservierung",
+        "subtitle": "Fiktive vegane Restaurant-Website mit mehreren Standorten und Tischreservierung",
         "highlights": [
-          "Startseite mit Schnellreservierung im Hero, Info-Streifen mit den heutigen Öffnungszeiten, Küchen-Abschnitt, Speisekarte mit Kategorie-Filter und Kontaktbereich",
-          "Standorte-Seite mit interaktiver Karte (Leaflet, OpenStreetMap)",
-          "Buchungsflow in drei Schritten ohne Seitenwechsel: freie Zeiten in Echtzeit vom Backend, Wünsche, Bestätigung mit Kalenderdatei (.ics)",
-          "Validierung im Frontend und erneut im Django-Backend, Fehler direkt am Feld, Bestätigung per E-Mail, Erinnerung am Vortag und Stornierung per Link ohne Login",
-          "Datenschutzfreundlich: lokal eingebundene Schrift, keine Cookies, kein Tracking",
-          "Eigenes Logo, Farbsystem auf HSL-Basis, responsives Layout mit Hamburger-Menü sowie Reservieren-Button und feste Leiste auf dem Handy",
-          "Barrierefrei nach WCAG AA mit sichtbarem Tastaturfokus und 79 automatisierten Tests (61 Vitest, 18 Django)"
+          "Layout nach einer Restaurant-Layout-Anleitung: eine Hauptaktion „Tisch reservieren“, überall derselbe Button-Text und kurze Wege zur Buchung",
+          "Startseite mit Statuszeile zu den heutigen Öffnungszeiten, Hero, Standortkarten mit Öffnungsstatus, antippbarer Telefonnummer und „Hier reservieren“, das den Standort im Formular vorwählt",
+          "Standorte-Seite mit interaktiver Karte (Leaflet, OpenStreetMap) und Filialen in allen 16 Landeshauptstädten, Speisekarte mit Kategorie-Filtern und Preisen auf Möhren-Schildern",
+          "Buchungsflow in drei Schritten ohne Seitenwechsel: freie Zeiten pro Standort in Echtzeit vom Backend, Wünsche, Bestätigung mit Kalenderdatei (.ics)",
+          "Validierung im Frontend und erneut im Django-Backend, Plätze werden pro Standort gezählt, Bestätigung per E-Mail, Erinnerung am Vortag und Stornierung per Link ohne Login",
+          "Datenschutzfreundlich: lokal eingebundene Schrift, keine Cookies, kein Tracking, dazu strukturierte Daten (Schema.org) und Bilder als WebP",
+          "Eigenes Logo, Hamburger-Menü und feste Leiste mit Reservieren, Anrufen und Anfahrt auf dem Handy, barrierefrei nach WCAG AA",
+          "81 automatisierte Tests (61 Vitest, 20 Django)"
         ]
       },
       "en": {
-        "subtitle": "Fictional vegan restaurant website with table reservations",
+        "subtitle": "Fictional vegan restaurant website with several locations and table reservations",
         "highlights": [
-          "Home page with quick booking in the hero, an info strip with today's opening hours, a kitchen section, a menu with category filter and a contact area",
-          "Locations page with an interactive map (Leaflet, OpenStreetMap)",
-          "Three-step booking flow without a page change: free times from the backend in real time, special requests, confirmation with a calendar file (.ics)",
-          "Validation in the frontend and again in the Django backend, errors at the field, confirmation by e-mail, a reminder the day before and cancellation by link without a login",
-          "Privacy friendly: locally hosted font, no cookies, no tracking",
-          "Own logo, HSL-based color system, responsive layout with a hamburger menu, plus a Reserve button and a fixed bar on phones",
-          "Accessible to WCAG AA with visible keyboard focus and 79 automated tests (61 Vitest, 18 Django)"
+          "Layout based on a restaurant layout guide: one main action, \"Reserve a table\", the same button text everywhere and short paths to booking",
+          "Home page with a status line for today's opening hours, a hero, location cards with opening status, a tappable phone number and \"Reserve here\", which preselects the location in the form",
+          "Locations page with an interactive map (Leaflet, OpenStreetMap) and branches in all 16 state capitals, a menu with category filters and prices on carrot tags",
+          "Three-step booking flow without a page change: free times per location in real time from the backend, special requests, confirmation with a calendar file (.ics)",
+          "Validation in the frontend and again in the Django backend, seats are counted per location, confirmation by e-mail, a reminder the day before and cancellation by link without a login",
+          "Privacy friendly: locally hosted font, no cookies, no tracking, plus structured data (Schema.org) and WebP images",
+          "Own logo, hamburger menu and a fixed bar with Reserve, Call and Directions on phones, accessible to WCAG AA",
+          "81 automated tests (61 Vitest, 20 Django)"
         ]
       }
     },
